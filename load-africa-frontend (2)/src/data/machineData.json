@@ -1,0 +1,82 @@
+[
+  {
+    "id": "m1",
+    "name": "TLB (Backhoe Loader)",
+    "category": "Earthmoving",
+    "hourlyRate": 500,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/tlb-eXNV9dFs.jpg"
+  },
+  {
+    "id": "m2",
+    "name": "Excavator",
+    "category": "Earthmoving",
+    "hourlyRate": 600,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/excavator-20t-DL9M2_S6.jpg"
+  },
+  {
+    "id": "m3",
+    "name": "Front End Loader",
+    "category": "Earthmoving",
+    "hourlyRate": 1100,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/front-end-loader-DbGXZ9BB.jpg"
+  },
+  {
+    "id": "m4",
+    "name": "Bulldozer",
+    "category": "Earthmoving",
+    "hourlyRate": 1800,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/bulldozer-d6-BtfDYsJK.jpg"
+  },
+  {
+    "id": "m5",
+    "name": "Grader",
+    "category": "Grading & Compaction",
+    "hourlyRate": 1600,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/grader-B-L1o32B.jpg"
+  },
+  {
+    "id": "m6",
+    "name": "Roller Compactor",
+    "category": "Grading & Compaction",
+    "hourlyRate": 900,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/roller-smooth-D3EDI3Cv.jpg"
+  },
+  {
+    "id": "m7",
+    "name": "Mobile Crane",
+    "category": "Lifting",
+    "hourlyRate": 2200,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/crane-25t-BkjBc-fv.jpg"
+  },
+  {
+    "id": "m8",
+    "name": "Forklift",
+    "category": "Lifting",
+    "hourlyRate": 650,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/forklift-Blkb1agK.jpg"
+  },
+  {
+    "id": "m9",
+    "name": "Rock Breaker / Drill Rig",
+    "category": "Drilling & Breaking",
+    "hourlyRate": 1400,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/rock-breaker-BZt997FN.jpg"
+  },
+  {
+    "id": "m10",
+    "name": "Concrete Mixer / Pump",
+    "category": "Concrete",
+    "hourlyRate": 1200,
+    "minHireHours": 4,
+    "image": "https://loadafrica.app/assets/concrete-mixer-Dojr4Dse.jpg"
+  }
+]
